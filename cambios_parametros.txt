@@ -1,0 +1,31 @@
+Replacements report
+============================================================
+Replaced join DOC (IDE_PARAMETRO=5) with direct field A.IDE_ACTIVIDADREMUNERADA (dest table SPA_TMM_PRODUCTOR_ACTIVIDAD) — replaced 6 occurrences
+Replaced join SEX (IDE_PARAMETRO=1) with direct field A.IDE_ACTIVIDADREMUNERADA (dest table SPA_TMM_PRODUCTOR_ACTIVIDAD) — replaced 6 occurrences
+Replaced join ECI (IDE_PARAMETRO=2) with direct field A.IDE_ACTIVIDADREMUNERADA (dest table SPA_TMM_PRODUCTOR_ACTIVIDAD) — replaced 3 occurrences
+Replaced join EDU (IDE_PARAMETRO=3) with direct field A.IDE_ACTIVIDADREMUNERADA (dest table SPA_TMM_PRODUCTOR_ACTIVIDAD) — replaced 6 occurrences
+Replaced join IDI (IDE_PARAMETRO=4) with direct field A.IDE_ACTIVIDADREMUNERADA (dest table SPA_TMM_PRODUCTOR_ACTIVIDAD) — replaced 3 occurrences
+Replaced join FING (IDE_PARAMETRO=7) with direct field A.IDE_ACTIVIDADREMUNERADA (dest table SPA_TMM_PRODUCTOR_ACTIVIDAD) — replaced 3 occurrences
+Replaced join FING_AG (IDE_PARAMETRO=11) with direct field A.IDE_ACTIVIDADREMUNERADA (dest table SPA_TMM_PRODUCTOR_ACTIVIDAD) — replaced 3 occurrences
+No mapping found for IDE_PARAMETRO=13 (join alias FING_OA); left join untouched; check SISDATCOM or ParametroFinal.
+Replaced join FING_PG (IDE_PARAMETRO=12) with direct field A.IDE_ACTIVIDADREMUNERADA (dest table SPA_TMM_PRODUCTOR_ACTIVIDAD) — replaced 3 occurrences
+Replaced join E (IDE_PARAMETRO=10) with direct field D.IDE_ACTIVIDADREMUNERADA (dest table SPA_TMM_PRODUCTOR_ACTIVIDAD) — replaced 8 occurrences
+Replaced join DOC (IDE_PARAMETRO=5) with direct field A.IDE_ACTIVIDADREMUNERADA (dest table SPA_TMM_PRODUCTOR_ACTIVIDAD) — replaced 0 occurrences
+Replaced join SEX (IDE_PARAMETRO=1) with direct field A.IDE_ACTIVIDADREMUNERADA (dest table SPA_TMM_PRODUCTOR_ACTIVIDAD) — replaced 0 occurrences
+No mapping found for IDE_PARAMETRO=14 (join alias PRE); left join untouched; check SISDATCOM or ParametroFinal.
+Replaced join EDU (IDE_PARAMETRO=3) with direct field A.IDE_ACTIVIDADREMUNERADA (dest table SPA_TMM_PRODUCTOR_ACTIVIDAD) — replaced 0 occurrences
+No mapping found for IDE_PARAMETRO=29 (join alias RGTEN); left join untouched; check SISDATCOM or ParametroFinal.
+Replaced join RGPRO (IDE_PARAMETRO=30) with direct field B.IDE_TIPOORGANIZACION (dest table SPA_TG_ORGANIZACION) — replaced 3 occurrences
+Replaced join ACTV (IDE_PARAMETRO=28) with direct field D.IDE_TIPOORGANIZACION (dest table SPA_TG_ORGANIZACION) — replaced 3 occurrences
+Replaced join CLAPRO (IDE_PARAMETRO=26) with direct field E.IDE_TIPOORGANIZACION (dest table SPA_TG_ORGANIZACION) — replaced 3 occurrences
+Could not parse ON clause for join alias BS: "BS.IDE_PARAMETRODET=A.IDE_CODBIENSERV"
+Replaced join SERVXT (IDE_PARAMETRO=17) with direct field A.IDE_SERVICIO (dest table SPA_TMD_SERVICIO_RECIBIDO) — replaced 3 occurrences
+
+Summary:
+  Joins processed: 20
+  Joins replaced: 16
+  Joins unmapped: 3
+  Unmapped details:
+    alias=FING_OA, IDE_PARAMETRO=13, source=A.IDE_FUENTEING_TIPO
+    alias=PRE, IDE_PARAMETRO=14, source=A.IDE_PARENTESCO
+    alias=RGTEN, IDE_PARAMETRO=29, source=B.IDE_REGTENENCIA

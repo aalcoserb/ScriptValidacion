@@ -1,0 +1,32 @@
+Fecha: 2026-07-09
+Responsable: Proceso automatizado con scripts locales (completar_parametro_con_mapeo.py, generar_reporte_sisnppa.py, validar_parametros_reporte.py, aplicar_reemplazo_parametro.py)
+
+Acciones realizadas:
+- Leído: ReporteAntiguo.sql, 1_Scripts consolidado migracion SISPPA.sql, SISNPPA.sql, ParametroFinal.xlsx
+- Completado: ParametroFinal.xlsx con mapeos desde el plan de migración
+- Generado: Reporte_SISNPPA.sql (primer pase), Reporte_SISNPPA_fixed.sql (joins reemplazadas donde fue posible)
+- Validado: validacion_parametros.txt (detección de IDE_PARAMETRO usados y mapeos)
+- Informe de cambios: cambios_parametros.txt (detalla joins reemplazadas y no mapeadas)
+
+Archivos creados:
+- Reporte_SISNPPA.sql
+- Reporte_SISNPPA_fixed.sql
+- validacion_parametros.txt
+- cambios_parametros.txt
+- creditos.txt (este archivo)
+
+Pendientes / notas:
+- Joins no mapeadas (revisar manualmente o buscar en SISDATCOM):
+  * alias=FING_OA, IDE_PARAMETRO=13, source=A.IDE_FUENTEING_TIPO
+  * alias=PRE, IDE_PARAMETRO=14, source=A.IDE_PARENTESCO
+  * alias=RGTEN, IDE_PARAMETRO=29, source=B.IDE_REGTENENCIA
+- Un caso no parseable: join alias=BS with ON clause "BS.IDE_PARAMETRODET=A.IDE_CODBIENSERV" (falta IDE_PARAMETRO constante en la comparación)
+- Los reemplazos actuales prefieren usar columnas destino directas desde tablas destino. Si prefieres mantener joins a tablas de parámetros para obtener textos (`TXT_NOMBRE`), puedo reintroducir joins a `SISNPPA2.SPA_TG_PARAMETRO` usando las columnas `IDE_PARAMETRO`/`IDE_PARAMETRODET` mapeadas.
+
+Comandos y scripts usados (workspace):
+- completar_parametro_con_mapeo.py
+- generar_reporte_sisnppa.py
+- validar_parametros_reporte.py
+- aplicar_reemplazo_parametro.py
+
+Si deseas, puedo crear un commit Git con estos cambios o subir los archivos a un repositorio si me indicas la ruta/remote.
